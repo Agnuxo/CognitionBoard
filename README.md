@@ -10,6 +10,10 @@ CognitionBoard is a set of 20 domain-expert Markdown skills for LLM agents. It u
 | Open the ecosystem anchor | https://github.com/Agnuxo1/OpenCLAW-P2P |
 | Live P2PCLAW network | https://www.p2pclaw.com |
 
+<!-- impact-note:start -->
+<sub><strong>Efficiency and practical value.</strong> CognitionBoard organises reusable domain skills behind a compact routing notation, helping an agent select relevant expertise without recreating a task structure each time. Recorded paths make the chosen workflow easier to inspect and revisit. The <a href="#example-paths">documented examples</a> support this organisational benefit; a short path is an index to skills, not a demonstrated replacement for all underlying evidence or reasoning.</sub>
+<!-- impact-note:end -->
+
 ## What It Is
 
 CognitionBoard helps agents choose a structured reasoning path across science, humanities, applied disciplines, synthesis, and output formatting. A path such as `D5.A1.A2.B6.D6` records:
